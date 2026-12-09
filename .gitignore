@@ -18,3 +18,7 @@ Thumbs.db
 *.log
 *.tmp
 *.swp
+
+# Keep local Codex credentials and session logs out of Git
+/.codex/auth.json
+/.codex/sessions/
